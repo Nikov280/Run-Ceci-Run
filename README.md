@@ -38,7 +38,7 @@
 
 ## 🛠️ Technical Overview
 * **Engine:** Unity (C# / WebGL)
-* **Architecture:** Self-contained game loop (`Assets/Scripts/Game.cs`) handling state management (`Menu`, `Help`, `Options`, `Play`, `Exit`, `Pause`, `Done`, `Over`), custom 2D physics/collision detection, sprite sheet animation, dynamic camera tracking, audio playback, and responsive virtual canvas scaling (`495 × 330` logical resolution) with multi-touch support.
+* **Architecture:** Self-contained game loop (`Assets/Scripts/Game.cs`) handling state management (`Menu`, `Help`, `Options`, `Play`, `Exit`, `Pause`, `Done`, `Over`), custom 2D physics/collision detection, sprite sheet animation, dynamic camera tracking, audio playback, and responsive virtual canvas scaling (495 × 330 logical coordinates scaled to 1440 × 960 native output) with multi-touch support.
 
 ---
 
